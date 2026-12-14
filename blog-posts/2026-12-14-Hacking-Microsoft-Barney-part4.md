@@ -93,7 +93,7 @@ That did not prove every BSS138 board was unsuitable. It showed that my active e
 
 Rather than change the protocol to compensate for a wiring problem, I went back to a known-good interface.
 
-I also measured the supposedly 5 V supply reaching the Pack through my USB-powered ESP32-S3 setup: it was closer to **3.5 V**. I added an external 5 V supply for the Pack. Remember the multimeter in the [equipment list from part one](./2026-11-10-Hacking-Microsoft-Barney-part1.md#what-equipment-do-we-need-)? It had just earned its place in the toolbox. Apparently, a "5 V" label is not a measurement. 😉
+I also measured the supposedly 5 V supply reaching the Pack through my USB-powered ESP32-S3 setup: it was closer to **3.5 V**. I added an external 5 V supply for the Pack. Remember the multimeter in the [equipment list from part one](./2026-11-10-Hacking-Microsoft-Barney-part1.md#what-equipment-do-we-need)? It had just earned its place in the toolbox. Apparently, a "5 V" label is not a measurement. 😉
 
 ## Windows XP enters the chat 💾
 
