@@ -4,6 +4,12 @@ This site is a collection of old blog posts, some are a bit more recent.
 
 <bloglist>
 
+[![thumb](../assets/2026-12-14-thumb.jpg) Bringing Microsoft's ActiMates Barney Back to Life  Part 4 Teaching an Old Dinosaur New Words](./2026-12-14-Hacking-Microsoft-Barney-part4.md)
+
+[![thumb](../assets/2026-11-25-thumb.jpg) Bringing Microsoft's ActiMates Barney Back to Life  Part 3 Giving the Bytes a Voice](./2026-11-25-Hacking-Microsoft-Barney-part3.md)
+
+[![thumb](../assets/2026-11-16-thumb.jpg) Bringing Microsoft's ActiMates Barney Back to Life  Part 2 Making Sense of Dinosaur Bytes](./2026-11-16-Hacking-Microsoft-Barney-part2.md)
+
 [![thumb](../assets/2026-11-10-thumb.jpg) Bringing Microsoft's ActiMates Barney Back to Life  Part 1 Listening Before Talking](./2026-11-10-Hacking-Microsoft-Barney-part1.md)
 
 [![thumb](../assets/2026-10-17-thumb.png) 2026 10 17 How this tiny Text2Speech synthesizer finds its voice](./2026-10-17-How-this-tiny-Text2Speech-synthesizer-finds-its-voice.md)
