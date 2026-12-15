@@ -135,6 +135,6 @@ That deserved a small celebration. Possibly not a song (if I sing, it will defin
 
 So far, I had recovered speech that the original software sent. I had **not** turned arbitrary text into new sentences for the toy.
 
-That is the challenge in the next post: going in the other direction, from text to audio, from audio to D6 frames, and through the original Pack to Barney.
+That is the challenge in the [next post](./2026-12-14-Hacking-Microsoft-Barney-part4.md): going in the other direction, from text to audio, from audio to D6 frames, and through the original Pack to Barney.
 
 Decoding a dinosaur is one thing. Persuading him to read my own sentences is where things get really interesting.
